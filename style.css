@@ -1,0 +1,85 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background-color: #fff8f0;
+}
+
+header {
+  background: #ff4d4d;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+nav {
+  background: #333;
+  text-align: center;
+  padding: 10px;
+}
+
+nav a {
+  color: white;
+  margin: 10px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: yellow;
+}
+
+.banner {
+  height: 300px;
+  background: url('https://images.unsplash.com/photo-1550547660-d9450f859349') center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgb(3, 1, 1);
+  font-size: 30px;
+}
+
+.container {
+  padding: 20px;
+}
+
+.menu {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.item {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  width: 250px;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.item img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.price {
+  color: red;
+  font-weight: bold;
+}
+
+.owner {
+  text-align: center;
+  padding: 30px;
+}
+
+.owner-content img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+}
+
+footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
